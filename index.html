@@ -21,7 +21,7 @@ h2{margin:0 0 12px;color:#0877a8}li{margin:9px 0;line-height:1.8}.warn{backgroun
 <h1>نبض التمريض</h1>
 <p class="tag">اتعلم التمريض ببساطة</p>
 <a class="btn dl" href="https://github.com/ashrifkasm/nabd-altamreed-download/releases/latest/download/nabd-altamreed.apk">⬇ تحميل التطبيق للأندرويد</a>
-<p class="meta">الإصدار 27 • حوالي 6.1 ميجا • أندرويد</p>
+<p class="meta">الإصدار 28 • حوالي 6.1 ميجا • أندرويد</p>
 <a class="btn tiktok" href="https://www.tiktok.com/@hala.mohamad116" target="_blank" rel="noopener noreferrer">♪ تابعنا على تيك توك</a>
 
 <section class="card"><h2>جوّه التطبيق</h2><ul>
@@ -55,7 +55,7 @@ document.querySelectorAll('.dl').forEach(function(el){el.addEventListener('click
     var parts=['apk.b64.partaa','apk.b64.partab','apk.b64.partac','apk.b64.partad','apk.b64.partae'];
     var b64='';
     for(var i=0;i<parts.length;i++){
-      var r=await fetch(parts[i]+'?v=27'); if(!r.ok) throw new Error(parts[i]);
+      var r=await fetch(parts[i]+'?v=28'); if(!r.ok) throw new Error(parts[i]);
       b64+=(await r.text()).replace(/\s/g,'');
       btn.textContent='⏳ جاري تجهيز التحميل... '+Math.round((i+1)/parts.length*100)+'%';
     }
